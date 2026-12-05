@@ -1,0 +1,14 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "remote-ipc",
+  "description": "Lets the injected titlebar call the app's commands on YouTube/Google origins only.",
+  "windows": ["main"],
+  "remote": {
+    "urls": [
+      "https://music.youtube.com/*",
+      "https://accounts.google.com/*",
+      "https://*.google.com/*"
+    ]
+  },
+  "permissions": ["core:default"]
+}
